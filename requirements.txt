@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pdf2image
+easyocr
+torch
+torchvision
+transformers
+pillow
+sentence-transformers
+chromadb
+opencv-python
+numpy
